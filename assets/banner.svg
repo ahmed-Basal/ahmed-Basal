@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Ahmed Saad - Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Status pill -->
+  <rect x="64" y="54" width="232" height="30" rx="15" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="84" cy="69" r="5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="100" y="74" fill="#c9d1d9" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.4">AVAILABLE FOR FULL-STACK ROLES</text>
+
+  <!-- Name -->
+  <text x="64" y="142" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Ahmed Saad</text>
+
+  <!-- Title -->
+  <text x="64" y="186" fill="url(#accent)" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">Full Stack Developer · .NET &amp; TypeScript</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="226" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Designing clean architectures (Vertical Slice, CQRS, Modular Monolith) and responsive web experiences.</text>
+
+  <!-- Accent bar -->
+  <rect x="64" y="258" width="140" height="4" rx="2" fill="url(#accent)"/>
+
+  <!-- Right-side code card -->
+  <g transform="translate(830, 62)">
+    <rect width="306" height="196" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    <circle cx="22" cy="20" r="5" fill="#ef4444" opacity="0.8"/>
+    <circle cx="40" cy="20" r="5" fill="#f59e0b" opacity="0.8"/>
+    <circle cx="58" cy="20" r="5" fill="#10b981" opacity="0.8"/>
+    <line x1="0" y1="38" x2="306" y2="38" stroke="#1e293b" stroke-width="1"/>
+    <text x="20" y="68" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">const engineer = {</text>
+    <text x="36" y="94" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">backend: <tspan fill="#34d399">".NET 9 / Node.js"</tspan>,</text>
+    <text x="36" y="120" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">frontend: <tspan fill="#34d399">"Angular / React"</tspan>,</text>
+    <text x="36" y="146" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">data: <tspan fill="#34d399">"PostgreSQL / Prisma"</tspan>,</text>
+    <text x="36" y="172" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">focus: <tspan fill="#f472b6">"Clean Architecture"</tspan></text>
+    <text x="20" y="190" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">};</text>
+  </g>
+</svg>
