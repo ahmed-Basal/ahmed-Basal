@@ -3,20 +3,20 @@
   <text x="24" y="34" fill="#38bdf8" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Top Languages (Public Repos)</text>
   <clipPath id="barClip"><rect x="24" y="54" width="432" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barClip)">
-  <rect x="24" y="54" width="324.0" height="10" fill="#38bdf8" />
-  <rect x="348" y="54" width="54.0" height="10" fill="#34d399" />
-  <rect x="402" y="54" width="54.0" height="10" fill="#818cf8" />
+  <rect x="24" y="54" width="288.0" height="10" fill="#38bdf8" />
+  <rect x="312" y="54" width="96.0" height="10" fill="#34d399" />
+  <rect x="408" y="54" width="48.0" height="10" fill="#818cf8" />
   </g>
   <g transform="translate(24, 92)">
     <circle cx="6" cy="-4" r="5" fill="#38bdf8"/>
-    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">C# <tspan fill="#8b949e" font-weight="400">(75.0%)</tspan></text>
+    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">C# <tspan fill="#8b949e" font-weight="400">(66.7%)</tspan></text>
   </g>
   <g transform="translate(244, 92)">
     <circle cx="6" cy="-4" r="5" fill="#34d399"/>
-    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">HTML <tspan fill="#8b949e" font-weight="400">(12.5%)</tspan></text>
+    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">TypeScript <tspan fill="#8b949e" font-weight="400">(22.2%)</tspan></text>
   </g>
   <g transform="translate(24, 120)">
     <circle cx="6" cy="-4" r="5" fill="#818cf8"/>
-    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">TypeScript <tspan fill="#8b949e" font-weight="400">(12.5%)</tspan></text>
+    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">HTML <tspan fill="#8b949e" font-weight="400">(11.1%)</tspan></text>
   </g>
 </svg>
