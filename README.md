@@ -175,10 +175,10 @@ I care deeply about software structure that stays maintainable as systems grow: 
 ### 🔄 Recently Updated Repositories
 | Repository | Description | Language | Last Push |
 |---|---|---|---|
+| [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Active repository | `C#` | 2026-12-05 |
 | [**questmind-3d**](https://github.com/ahmed-Basal/questmind-3d) | Active repository | `TypeScript` | 2026-12-04 |
 | [**codecollabs**](https://github.com/ahmed-Basal/codecollabs) | Active repository | `C#` | 2026-12-01 |
 | [**ShopVerse**](https://github.com/ahmed-Basal/ShopVerse) | Active repository | `HTML` | 2026-12-01 |
-| [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Active repository | `C#` | 2026-11-30 |
 | [**Luxury**](https://github.com/ahmed-Basal/Luxury) | Active repository | `C#` | 2026-11-30 |
 
 ---
