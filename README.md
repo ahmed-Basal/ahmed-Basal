@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <img src="assets/banner-light.svg" alt="Ahmed Saad — Full-Stack & Backend Developer" width="856" />
-  </picture>
+  <img src="assets/hero-banner.png" alt="Ahmed Saad — Full-Stack & Backend Developer (.NET & TypeScript)" width="856" />
 </p>
 
 <p align="center">
@@ -14,62 +11,29 @@
 
 ---
 
-## Visual Project Showcase
+## Services & Engineering Focus
 
 <p align="center">
-  <a href="https://github.com/ahmed-Basal/Event-Hub"><img src="https://raw.githubusercontent.com/ahmed-Basal/Event-Hub/main/docs/assets/screenshots/home.png" alt="DevMeet Egypt — Meetup & Ticketing Platform" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/CURATED"><img src="https://raw.githubusercontent.com/ahmed-Basal/CURATED/main/docs/assets/screenshots/storefront.png" alt="CURATED — Luxury E-Commerce Storefront" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/VidePlus"><img src="https://raw.githubusercontent.com/ahmed-Basal/VidePlus/master/docs/screenshots/home-feed.png" alt="VidPulse — Video Streaming & Creator Studio" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/ShopVerse"><img src="https://raw.githubusercontent.com/ahmed-Basal/ShopVerse/master/docs/screenshots/01-home.png" alt="ShopVerse — Full-Stack E-Commerce Storefront" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/codecollabs"><img src="https://raw.githubusercontent.com/ahmed-Basal/codecollabs/main/docs/screenshots/home.png" alt="CodeCollab — Developer Collaboration Workspace" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/questmind-3d"><img src="https://raw.githubusercontent.com/ahmed-Basal/questmind-3d/main/public/assets/boss_3d.jpg" alt="QuestMind 3D — ADHD Desktop OS" width="420" /></a>
-</p>
-
-<p align="center">
-  Explore the full 3D interactive gallery &amp; multi-screen previews at <a href="https://ahmed-basal.github.io"><strong>ahmed-basal.github.io</strong></a> · Live App: <a href="https://devmeet-egypt.vercel.app"><strong>devmeet-egypt.vercel.app</strong></a>
+  <img src="assets/service-backend.png" alt="Backend Engineering — .NET 9-11, Node.js, PostgreSQL, Redis" width="276" />
+  <img src="assets/service-frontend.png" alt="Frontend Systems — Next.js 15, React 19, Angular 17, Tailwind CSS" width="276" />
+  <img src="assets/service-arch.png" alt="Architecture & QA — Vertical Slice Architecture, CQRS, Keycloak, Docker, Playwright" width="276" />
 </p>
 
 ---
 
-## Selected Systems
+## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/ahmed-Basal/Event-Hub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-eventhub-dark.svg" />
-      <img src="assets/card-eventhub-light.svg" alt="DevMeet Egypt (Event-Hub)" width="420" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahmed-Basal/CURATED">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-curated-dark.svg" />
-      <img src="assets/card-curated-light.svg" alt="CURATED" width="420" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahmed-Basal/VidePlus">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-vidpulse-dark.svg" />
-      <img src="assets/card-vidpulse-light.svg" alt="VidPulse (VidePlus)" width="420" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahmed-Basal/codecollabs">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-codecollab-dark.svg" />
-      <img src="assets/card-codecollab-light.svg" alt="CodeCollab" width="420" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahmed-Basal/ShopVerse">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-shopverse-dark.svg" />
-      <img src="assets/card-shopverse-light.svg" alt="ShopVerse" width="420" />
-    </picture>
-  </a>
-  <a href="https://github.com/ahmed-Basal/questmind-3d">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-questmind-dark.svg" />
-      <img src="assets/card-questmind-light.svg" alt="QuestMind 3D" width="420" />
-    </picture>
-  </a>
+  <a href="https://github.com/ahmed-Basal/Event-Hub"><img src="assets/project-eventhub.png" alt="DevMeet Egypt — Meetup & Ticketing Platform" width="420" /></a>
+  <a href="https://github.com/ahmed-Basal/CURATED"><img src="assets/project-curated.png" alt="CURATED — Luxury E-Commerce Platform" width="420" /></a>
+  <a href="https://github.com/ahmed-Basal/VidePlus"><img src="assets/project-vidpulse.png" alt="VidPulse — Video Streaming & Creator Studio" width="420" /></a>
+  <a href="https://github.com/ahmed-Basal/codecollabs"><img src="assets/project-codecollab.png" alt="CodeCollab — Developer Collaboration Workspace" width="420" /></a>
+  <a href="https://github.com/ahmed-Basal/ShopVerse"><img src="assets/project-shopverse.png" alt="ShopVerse — Full-Stack E-Commerce & Admin" width="420" /></a>
+  <a href="https://github.com/ahmed-Basal/questmind-3d"><img src="assets/project-questmind.png" alt="QuestMind 3D — ADHD Desktop OS" width="420" /></a>
+</p>
+
+<p align="center">
+  Live 3D Portfolio: <a href="https://ahmed-basal.github.io"><strong>ahmed-basal.github.io</strong></a> · Live App: <a href="https://devmeet-egypt.vercel.app"><strong>devmeet-egypt.vercel.app</strong></a> · More: <a href="https://github.com/ahmed-Basal/E-comerce-NodeJs"><strong>E-comerce-NodeJs</strong></a>
 </p>
 
 ---

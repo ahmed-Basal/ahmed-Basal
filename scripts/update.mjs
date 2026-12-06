@@ -23,25 +23,27 @@ const FALLBACK_DESCRIPTIONS = {
 const THEMES = {
   light: {
     bg: '#ffffff',
-    subBg: '#fafafa',
-    border: '#e5e5e5',
-    borderSoft: '#efefef',
-    ink: '#0a0a0a',
-    muted: '#525252',
-    faint: '#737373',
-    bars: ['#0a0a0a', '#525252', '#a3a3a3', '#059669', '#d4d4d4'],
+    subBg: '#f8fafc',
+    border: '#e2e8f0',
+    borderSoft: '#eef2f7',
+    ink: '#0f172a',
+    muted: '#475569',
+    faint: '#64748b',
+    bars: ['#2563eb', '#059669', '#d97706', '#e11d48', '#4f46e5'],
     live: '#059669',
+    accent: '#2563eb',
   },
   dark: {
-    bg: '#111111',
-    subBg: '#171717',
-    border: '#262626',
-    borderSoft: '#1f1f1f',
-    ink: '#fafafa',
-    muted: '#a3a3a3',
-    faint: '#8a8a8a',
-    bars: ['#fafafa', '#a3a3a3', '#666666', '#10b981', '#404040'],
-    live: '#10b981',
+    bg: '#111827',
+    subBg: '#1e293b',
+    border: '#334155',
+    borderSoft: '#1f2937',
+    ink: '#f8fafc',
+    muted: '#cbd5e1',
+    faint: '#94a3b8',
+    bars: ['#38bdf8', '#34d399', '#fbbf24', '#fb7185', '#818cf8'],
+    live: '#34d399',
+    accent: '#38bdf8',
   },
 };
 
@@ -84,7 +86,7 @@ function buildStatsSvg({ publicRepos, totalStars, totalForks, followers, updated
   <g transform="translate(216, 62)">
     <rect width="182" height="50" rx="8" fill="${t.subBg}" stroke="${t.border}"/>
     <text x="14" y="20" fill="${t.faint}" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Stars</text>
-    <text x="14" y="40" fill="${t.ink}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="700">${totalStars}</text>
+    <text x="14" y="40" fill="${t.accent}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="700">${totalStars}</text>
   </g>
   <g transform="translate(22, 122)">
     <rect width="182" height="50" rx="8" fill="${t.subBg}" stroke="${t.border}"/>
