@@ -9,6 +9,16 @@ const EXCLUDED = new Set([
   'schoolmangement',
 ]);
 
+const FALLBACK_DESCRIPTIONS = {
+  CURATED: 'Luxury e-commerce storefront & admin platform (.NET 10, Next.js 15)',
+  'Event-Hub': 'Meetup, ticketing & community platform for Egypt (.NET 11, Next.js 15)',
+  VidePlus: 'Video streaming, Creator Studio & SSE platform (.NET 10 VSA, Next.js 15)',
+  codecollabs: 'Developer collaboration workspace with VSA & CQRS (.NET 9, PostgreSQL)',
+  ShopVerse: 'E-commerce storefront & RBAC admin (Angular 17, Node.js, Prisma)',
+  'questmind-3d': '3D Neo-Brutalist desktop focus & task OS (TypeScript, Electron, SQLite)',
+  'E-comerce-NodeJs': 'Full-stack e-commerce (Angular 17, PrimeNG, Node.js, MongoDB)',
+};
+
 const headers = {
   'User-Agent': 'profile-readme-updater',
   Accept: 'application/vnd.github+json',
@@ -34,7 +44,7 @@ function escapeXml(str) {
 }
 
 function buildStatsSvg({ publicRepos, totalStars, totalForks, followers, updatedDate }) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="100%" height="190" role="img" aria-label="GitHub Stats">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" role="img" aria-label="GitHub Stats">
   <rect width="480" height="190" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
   <text x="24" y="34" fill="#38bdf8" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">GitHub Overview</text>
   <text x="456" y="34" text-anchor="end" fill="#64748b" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Updated ${escapeXml(updatedDate)}</text>
@@ -91,7 +101,7 @@ function buildLangsSvg(langEntries) {
     })
     .join('\n  ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="100%" height="190" role="img" aria-label="Top Languages">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" role="img" aria-label="Top Languages">
   <rect width="480" height="190" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
   <text x="24" y="34" fill="#38bdf8" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Top Languages (Public Repos)</text>
   <clipPath id="barClip"><rect x="24" y="54" width="432" height="10" rx="5"/></clipPath>
@@ -140,14 +150,16 @@ async function main() {
   fs.writeFileSync(path.resolve('assets/langs.svg'), buildLangsSvg(topLangs), 'utf8');
 
   const recentRows = ownRepos.slice(0, 5).map((r) => {
-    const desc = (r.description || 'Active repository').replace(/\|/g, '\\|');
+    const rawDesc = r.description || FALLBACK_DESCRIPTIONS[r.name] || 'Software repository';
+    const trimmed = rawDesc.length > 72 ? `${rawDesc.slice(0, 69)}...` : rawDesc;
+    const desc = trimmed.replace(/\|/g, '\\|');
     const lang = r.language || '—';
     const pushed = r.pushed_at ? r.pushed_at.slice(0, 10) : '—';
     return `| [**${r.name}**](${r.html_url}) | ${desc} | \`${lang}\` | ${pushed} |`;
   });
 
   const recentTable = [
-    '| Repository | Description | Language | Last Push |',
+    '| Repository | Summary | Language | Updated |',
     '|---|---|---|---|',
     ...recentRows,
   ].join('\n');
