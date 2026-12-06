@@ -4,6 +4,7 @@ import path from 'node:path';
 const USERNAME = 'ahmed-Basal';
 const EXCLUDED = new Set([
   'ahmed-Basal',
+  'ahmed-Basal.github.io',
   'sportz-webscoket-',
   'leavemangemetnSystem',
   'schoolmangement',
@@ -17,6 +18,31 @@ const FALLBACK_DESCRIPTIONS = {
   ShopVerse: 'E-commerce storefront & RBAC admin (Angular 17, Node.js, Prisma)',
   'questmind-3d': '3D Neo-Brutalist desktop focus & task OS (TypeScript, Electron, SQLite)',
   'E-comerce-NodeJs': 'Full-stack e-commerce (Angular 17, PrimeNG, Node.js, MongoDB)',
+};
+
+const THEMES = {
+  light: {
+    bg: '#ffffff',
+    subBg: '#fafafa',
+    border: '#e5e5e5',
+    borderSoft: '#efefef',
+    ink: '#0a0a0a',
+    muted: '#525252',
+    faint: '#737373',
+    bars: ['#0a0a0a', '#525252', '#a3a3a3', '#059669', '#d4d4d4'],
+    live: '#059669',
+  },
+  dark: {
+    bg: '#111111',
+    subBg: '#171717',
+    border: '#262626',
+    borderSoft: '#1f1f1f',
+    ink: '#fafafa',
+    muted: '#a3a3a3',
+    faint: '#8a8a8a',
+    bars: ['#fafafa', '#a3a3a3', '#666666', '#10b981', '#404040'],
+    live: '#10b981',
+  },
 };
 
 const headers = {
@@ -43,39 +69,38 @@ function escapeXml(str) {
     .replace(/"/g, '&quot;');
 }
 
-function buildStatsSvg({ publicRepos, totalStars, totalForks, followers, updatedDate }) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 196" width="420" height="196" role="img" aria-label="GitHub Overview">
-  <rect width="420" height="196" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.2"/>
-  <text x="22" y="34" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">GitHub Overview</text>
-  <text x="398" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">${escapeXml(updatedDate)}</text>
-  <line x1="22" y1="48" x2="398" y2="48" stroke="#182234" stroke-width="1"/>
+function buildStatsSvg({ publicRepos, totalStars, totalForks, followers, updatedDate }, t) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 192" width="420" height="192" role="img" aria-label="GitHub Overview">
+  <rect width="420" height="192" rx="10" fill="${t.bg}" stroke="${t.border}" stroke-width="1.2"/>
+  <text x="22" y="34" fill="${t.ink}" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="-0.3">GitHub Overview</text>
+  <text x="398" y="34" text-anchor="end" fill="${t.faint}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">${escapeXml(updatedDate)}</text>
+  <line x1="22" y1="48" x2="398" y2="48" stroke="${t.borderSoft}" stroke-width="1"/>
 
   <g transform="translate(22, 62)">
-    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
-    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Public Repos</text>
-    <text x="14" y="42" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${publicRepos}</text>
+    <rect width="182" height="50" rx="8" fill="${t.subBg}" stroke="${t.border}"/>
+    <text x="14" y="20" fill="${t.faint}" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Public Repos</text>
+    <text x="14" y="40" fill="${t.ink}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="700">${publicRepos}</text>
   </g>
   <g transform="translate(216, 62)">
-    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
-    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Stars</text>
-    <text x="14" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${totalStars}</text>
+    <rect width="182" height="50" rx="8" fill="${t.subBg}" stroke="${t.border}"/>
+    <text x="14" y="20" fill="${t.faint}" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Stars</text>
+    <text x="14" y="40" fill="${t.ink}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="700">${totalStars}</text>
   </g>
-  <g transform="translate(22, 124)">
-    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
-    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Forks</text>
-    <text x="14" y="42" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${totalForks}</text>
+  <g transform="translate(22, 122)">
+    <rect width="182" height="50" rx="8" fill="${t.subBg}" stroke="${t.border}"/>
+    <text x="14" y="20" fill="${t.faint}" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Forks</text>
+    <text x="14" y="40" fill="${t.ink}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="700">${totalForks}</text>
   </g>
-  <g transform="translate(216, 124)">
-    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
-    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Followers</text>
-    <text x="14" y="42" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${followers}</text>
+  <g transform="translate(216, 122)">
+    <rect width="182" height="50" rx="8" fill="${t.subBg}" stroke="${t.border}"/>
+    <text x="14" y="20" fill="${t.faint}" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Followers</text>
+    <text x="14" y="40" fill="${t.live}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17.5" font-weight="700">${followers}</text>
   </g>
 </svg>
 `;
 }
 
-function buildLangsSvg(langEntries) {
-  const colors = ['#38bdf8', '#34d399', '#f59e0b', '#a5b4fc', '#fb7185'];
+function buildLangsSvg(langEntries, t) {
   const total = langEntries.reduce((sum, [, count]) => sum + count, 0) || 1;
   const barWidth = 376;
   let offset = 0;
@@ -83,7 +108,7 @@ function buildLangsSvg(langEntries) {
   const barSegments = langEntries
     .map(([lang, count], i) => {
       const pct = (count / total) * barWidth;
-      const seg = `<rect x="${(22 + offset).toFixed(1)}" y="66" width="${pct.toFixed(1)}" height="10" fill="${colors[i % colors.length]}" />`;
+      const seg = `<rect x="${(22 + offset).toFixed(1)}" y="66" width="${pct.toFixed(1)}" height="9" fill="${t.bars[i % t.bars.length]}" />`;
       offset += pct;
       return seg;
     })
@@ -95,20 +120,20 @@ function buildLangsSvg(langEntries) {
       const col = i % 2;
       const row = Math.floor(i / 2);
       const x = 22 + col * 192;
-      const y = 108 + row * 30;
+      const y = 108 + row * 29;
       return `<g transform="translate(${x}, ${y})">
-    <circle cx="5" cy="-4" r="4.5" fill="${colors[i % colors.length]}"/>
-    <text x="16" y="0" fill="#e2e8f0" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">${escapeXml(lang)} <tspan fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">${pct}%</tspan></text>
+    <circle cx="5" cy="-4" r="4.5" fill="${t.bars[i % t.bars.length]}"/>
+    <text x="16" y="0" fill="${t.ink}" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">${escapeXml(lang)} <tspan fill="${t.faint}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">${pct}%</tspan></text>
   </g>`;
     })
     .join('\n  ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 196" width="420" height="196" role="img" aria-label="Top Languages">
-  <rect width="420" height="196" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.2"/>
-  <text x="22" y="34" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Top Languages</text>
-  <text x="398" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">public repos</text>
-  <line x1="22" y1="48" x2="398" y2="48" stroke="#182234" stroke-width="1"/>
-  <clipPath id="barClip"><rect x="22" y="66" width="${barWidth}" height="10" rx="5"/></clipPath>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 192" width="420" height="192" role="img" aria-label="Top Languages">
+  <rect width="420" height="192" rx="10" fill="${t.bg}" stroke="${t.border}" stroke-width="1.2"/>
+  <text x="22" y="34" fill="${t.ink}" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="-0.3">Top Languages</text>
+  <text x="398" y="34" text-anchor="end" fill="${t.faint}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">public repos</text>
+  <line x1="22" y1="48" x2="398" y2="48" stroke="${t.borderSoft}" stroke-width="1"/>
+  <clipPath id="barClip"><rect x="22" y="66" width="${barWidth}" height="9" rx="4.5"/></clipPath>
   <g clip-path="url(#barClip)">
   ${barSegments}
   </g>
@@ -138,20 +163,19 @@ async function main() {
     .slice(0, 5);
 
   const updatedDate = new Date().toISOString().slice(0, 10);
+  const statsPayload = {
+    publicRepos: user.public_repos ?? ownRepos.length,
+    totalStars,
+    totalForks,
+    followers: user.followers ?? 0,
+    updatedDate,
+  };
 
   fs.mkdirSync(path.resolve('assets'), { recursive: true });
-  fs.writeFileSync(
-    path.resolve('assets/stats.svg'),
-    buildStatsSvg({
-      publicRepos: user.public_repos ?? ownRepos.length,
-      totalStars,
-      totalForks,
-      followers: user.followers ?? 0,
-      updatedDate,
-    }),
-    'utf8'
-  );
-  fs.writeFileSync(path.resolve('assets/langs.svg'), buildLangsSvg(topLangs), 'utf8');
+  for (const [mode, theme] of Object.entries(THEMES)) {
+    fs.writeFileSync(path.resolve(`assets/stats-${mode}.svg`), buildStatsSvg(statsPayload, theme), 'utf8');
+    fs.writeFileSync(path.resolve(`assets/langs-${mode}.svg`), buildLangsSvg(topLangs, theme), 'utf8');
+  }
 
   const recentRows = ownRepos.slice(0, 5).map((r) => {
     const rawDesc = r.description || FALLBACK_DESCRIPTIONS[r.name] || 'Software repository';
@@ -171,7 +195,7 @@ async function main() {
   const template = fs.readFileSync(path.resolve('README.template.md'), 'utf8');
   const output = template.replace('<!--RECENT-->', recentTable);
   fs.writeFileSync(path.resolve('README.md'), output, 'utf8');
-  console.log('Updated README.md, assets/stats.svg, and assets/langs.svg');
+  console.log('Updated README.md and light/dark Studio Editorial SVGs');
 }
 
 main().catch((err) => {

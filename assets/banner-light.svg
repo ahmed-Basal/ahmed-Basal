@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 856 236" width="856" height="236" role="img" aria-label="Ahmed Saad — Full-Stack and Backend Developer">
+  <rect width="856" height="236" rx="12" fill="#ffffff" stroke="#e5e5e5" stroke-width="1.2"/>
+
+  <!-- Availability pill -->
+  <rect x="34" y="28" width="232" height="28" rx="14" fill="#fafafa" stroke="#e5e5e5" stroke-width="1"/>
+  <circle cx="51" cy="42" r="4" fill="#059669"/>
+  <text x="63" y="46" fill="#525252" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Cairo, Egypt · Open to Roles</text>
+
+  <!-- Primary Typography -->
+  <text x="34" y="110" fill="#0a0a0a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.6">Ahmed Saad</text>
+  <text x="34" y="140" fill="#525252" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Full-Stack &amp; Backend Developer</text>
+
+  <text x="34" y="174" fill="#525252" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Building production-grade .NET 9–11 and TypeScript platforms focused on</text>
+  <text x="34" y="194" fill="#525252" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Vertical Slice Architecture, CQRS, real-time systems, and Playwright E2E.</text>
+
+  <!-- Right Studio Index Spec -->
+  <line x1="556" y1="28" x2="556" y2="208" stroke="#e5e5e5" stroke-width="1"/>
+
+  <text x="580" y="46" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">BACKEND</text>
+  <text x="580" y="65" fill="#0a0a0a" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="600">.NET 9–11 · ASP.NET Core · Node.js</text>
+  <line x1="580" y1="80" x2="822" y2="80" stroke="#efefef" stroke-width="1"/>
+
+  <text x="580" y="100" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">FRONTEND</text>
+  <text x="580" y="119" fill="#0a0a0a" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="600">Next.js 15 · React 19 · Angular 17</text>
+  <line x1="580" y1="134" x2="822" y2="134" stroke="#efefef" stroke-width="1"/>
+
+  <text x="580" y="154" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">DATA &amp; ARCHITECTURE</text>
+  <text x="580" y="173" fill="#0a0a0a" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="600">PostgreSQL · SQL Server · Redis</text>
+  <text x="580" y="196" fill="#737373" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ahmed-basal.github.io</text>
+</svg>
