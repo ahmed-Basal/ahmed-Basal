@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" width="420" height="190" role="img" aria-label="DevMeet Egypt — Meetup and Ticketing Platform">
+  <defs>
+    <radialGradient id="g-ev" cx="100%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="420" height="190" rx="14" fill="#0d1117"/>
+  <rect width="420" height="190" rx="14" fill="url(#g-ev)"/>
+  <rect x="0.6" y="0.6" width="418.8" height="188.8" rx="13.4" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Geometric Calendar/Ticket Mark -->
+  <g transform="translate(22, 22)" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#0d1c2b" stroke="#1b3b5a" stroke-width="1"/>
+    <rect x="9" y="11" width="16" height="14" rx="2"/>
+    <line x1="9" y1="16" x2="25" y2="16"/>
+    <line x1="13" y1="8.5" x2="13" y2="12"/>
+    <line x1="21" y1="8.5" x2="21" y2="12"/>
+  </g>
+
+  <text x="68" y="37" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">DevMeet Egypt</text>
+  <text x="68" y="54" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ahmed-Basal/Event-Hub</text>
+
+  <!-- Live pill -->
+  <rect x="336" y="24" width="62" height="24" rx="12" fill="#0b241d" stroke="#16503e" stroke-width="1"/>
+  <circle cx="350" cy="36" r="3" fill="#34d399"/>
+  <text x="358" y="40" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">LIVE</text>
+
+  <line x1="22" y1="72" x2="398" y2="72" stroke="#182234" stroke-width="1"/>
+
+  <text x="22" y="96" fill="#cbd5e1" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13">Open-source meetup &amp; ticketing platform for Egypt's devs</text>
+  <text x="22" y="116" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="13">— Keycloak PKCE, Stripe locks, SignalR, OpenTelemetry.</text>
+
+  <g transform="translate(22, 144)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+    <rect x="0" y="0" width="66" height="24" rx="6" fill="#161b22" stroke="#263244"/>
+    <text x="33" y="15.5" text-anchor="middle" fill="#c4b5fd">.NET 11</text>
+
+    <rect x="74" y="0" width="84" height="24" rx="6" fill="#161b22" stroke="#263244"/>
+    <text x="116" y="15.5" text-anchor="middle" fill="#e2e8f0">Next.js 15</text>
+
+    <rect x="166" y="0" width="76" height="24" rx="6" fill="#161b22" stroke="#263244"/>
+    <text x="204" y="15.5" text-anchor="middle" fill="#93c5fd">Postgres</text>
+
+    <rect x="250" y="0" width="74" height="24" rx="6" fill="#161b22" stroke="#263244"/>
+    <text x="287" y="15.5" text-anchor="middle" fill="#fde68a">Keycloak</text>
+
+    <rect x="332" y="0" width="44" height="24" rx="6" fill="#161b22" stroke="#263244"/>
+    <text x="354" y="15.5" text-anchor="middle" fill="#7dd3fc">OTel</text>
+  </g>
+</svg>

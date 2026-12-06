@@ -44,44 +44,46 @@ function escapeXml(str) {
 }
 
 function buildStatsSvg({ publicRepos, totalStars, totalForks, followers, updatedDate }) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" role="img" aria-label="GitHub Stats">
-  <rect width="480" height="190" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <text x="24" y="34" fill="#38bdf8" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">GitHub Overview</text>
-  <text x="456" y="34" text-anchor="end" fill="#64748b" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Updated ${escapeXml(updatedDate)}</text>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 196" width="420" height="196" role="img" aria-label="GitHub Overview">
+  <rect width="420" height="196" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="22" y="34" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">GitHub Overview</text>
+  <text x="398" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">${escapeXml(updatedDate)}</text>
+  <line x1="22" y1="48" x2="398" y2="48" stroke="#182234" stroke-width="1"/>
 
-  <g transform="translate(24, 54)">
-    <rect width="206" height="54" rx="8" fill="#161b22" stroke="#21262d"/>
-    <text x="16" y="23" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Public Repositories</text>
-    <text x="16" y="43" fill="#f8fafc" font-family="ui-sans-serif, sans-serif" font-size="18" font-weight="700">${publicRepos}</text>
+  <g transform="translate(22, 62)">
+    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
+    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Public Repos</text>
+    <text x="14" y="42" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${publicRepos}</text>
   </g>
-  <g transform="translate(250, 54)">
-    <rect width="206" height="54" rx="8" fill="#161b22" stroke="#21262d"/>
-    <text x="16" y="23" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Total Stars</text>
-    <text x="16" y="43" fill="#f8fafc" font-family="ui-sans-serif, sans-serif" font-size="18" font-weight="700">${totalStars}</text>
+  <g transform="translate(216, 62)">
+    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
+    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Stars</text>
+    <text x="14" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${totalStars}</text>
   </g>
-  <g transform="translate(24, 118)">
-    <rect width="206" height="54" rx="8" fill="#161b22" stroke="#21262d"/>
-    <text x="16" y="23" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Total Forks</text>
-    <text x="16" y="43" fill="#f8fafc" font-family="ui-sans-serif, sans-serif" font-size="18" font-weight="700">${totalForks}</text>
+  <g transform="translate(22, 124)">
+    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
+    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Total Forks</text>
+    <text x="14" y="42" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${totalForks}</text>
   </g>
-  <g transform="translate(250, 118)">
-    <rect width="206" height="54" rx="8" fill="#161b22" stroke="#21262d"/>
-    <text x="16" y="23" fill="#8b949e" font-family="ui-sans-serif, sans-serif" font-size="12">Followers</text>
-    <text x="16" y="43" fill="#f8fafc" font-family="ui-sans-serif, sans-serif" font-size="18" font-weight="700">${followers}</text>
+  <g transform="translate(216, 124)">
+    <rect width="182" height="52" rx="9" fill="#111827" stroke="#1e293b"/>
+    <text x="14" y="21" fill="#94a3b8" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="11.5">Followers</text>
+    <text x="14" y="42" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">${followers}</text>
   </g>
 </svg>
 `;
 }
 
 function buildLangsSvg(langEntries) {
-  const colors = ['#38bdf8', '#34d399', '#818cf8', '#f59e0b', '#f472b6'];
+  const colors = ['#38bdf8', '#34d399', '#f59e0b', '#a5b4fc', '#fb7185'];
   const total = langEntries.reduce((sum, [, count]) => sum + count, 0) || 1;
+  const barWidth = 376;
   let offset = 0;
 
   const barSegments = langEntries
     .map(([lang, count], i) => {
-      const pct = (count / total) * 432;
-      const seg = `<rect x="${24 + offset}" y="54" width="${pct.toFixed(1)}" height="10" fill="${colors[i % colors.length]}" />`;
+      const pct = (count / total) * barWidth;
+      const seg = `<rect x="${(22 + offset).toFixed(1)}" y="66" width="${pct.toFixed(1)}" height="10" fill="${colors[i % colors.length]}" />`;
       offset += pct;
       return seg;
     })
@@ -92,19 +94,21 @@ function buildLangsSvg(langEntries) {
       const pct = ((count / total) * 100).toFixed(1);
       const col = i % 2;
       const row = Math.floor(i / 2);
-      const x = 24 + col * 220;
-      const y = 92 + row * 28;
+      const x = 22 + col * 192;
+      const y = 108 + row * 30;
       return `<g transform="translate(${x}, ${y})">
-    <circle cx="6" cy="-4" r="5" fill="${colors[i % colors.length]}"/>
-    <text x="18" y="0" fill="#c9d1d9" font-family="ui-sans-serif, sans-serif" font-size="13" font-weight="600">${escapeXml(lang)} <tspan fill="#8b949e" font-weight="400">(${pct}%)</tspan></text>
+    <circle cx="5" cy="-4" r="4.5" fill="${colors[i % colors.length]}"/>
+    <text x="16" y="0" fill="#e2e8f0" font-family="ui-sans-serif, -apple-system, Segoe UI, sans-serif" font-size="12.5" font-weight="600">${escapeXml(lang)} <tspan fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="400">${pct}%</tspan></text>
   </g>`;
     })
     .join('\n  ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" role="img" aria-label="Top Languages">
-  <rect width="480" height="190" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
-  <text x="24" y="34" fill="#38bdf8" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Top Languages (Public Repos)</text>
-  <clipPath id="barClip"><rect x="24" y="54" width="432" height="10" rx="5"/></clipPath>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 196" width="420" height="196" role="img" aria-label="Top Languages">
+  <rect width="420" height="196" rx="14" fill="#0d1117" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="22" y="34" fill="#f8fafc" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Top Languages</text>
+  <text x="398" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">public repos</text>
+  <line x1="22" y1="48" x2="398" y2="48" stroke="#182234" stroke-width="1"/>
+  <clipPath id="barClip"><rect x="22" y="66" width="${barWidth}" height="10" rx="5"/></clipPath>
   <g clip-path="url(#barClip)">
   ${barSegments}
   </g>
@@ -151,7 +155,7 @@ async function main() {
 
   const recentRows = ownRepos.slice(0, 5).map((r) => {
     const rawDesc = r.description || FALLBACK_DESCRIPTIONS[r.name] || 'Software repository';
-    const trimmed = rawDesc.length > 72 ? `${rawDesc.slice(0, 69)}...` : rawDesc;
+    const trimmed = rawDesc.length > 68 ? `${rawDesc.slice(0, 65)}...` : rawDesc;
     const desc = trimmed.replace(/\|/g, '\\|');
     const lang = r.language || '—';
     const pushed = r.pushed_at ? r.pushed_at.slice(0, 10) : '—';
