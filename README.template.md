@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ahmed-basal.github.io"><img src="https://img.shields.io/badge/3D_Interactive_Portfolio-ahmed--basal.github.io-2563eb?style=flat-square&logo=googlechrome&logoColor=ffffff" height="28" alt="3D Interactive Portfolio" /></a>
   <a href="mailto:ahmedbassl913@gmail.com"><img src="https://img.shields.io/badge/Email-ahmedbassl913%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=ffffff" height="28" alt="Email ahmedbassl913@gmail.com" /></a>
   <a href="https://www.linkedin.com/in/ahmed-saad-2234b1408/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Saad-0A66C2?style=flat-square&logo=linkedin&logoColor=ffffff" height="28" alt="LinkedIn Ahmed Saad" /></a>
   <a href="https://wa.me/201016659869"><img src="https://img.shields.io/badge/WhatsApp-%2B20_101_665_9869-059669?style=flat-square&logo=whatsapp&logoColor=ffffff" height="28" alt="WhatsApp Ahmed Saad" /></a>
@@ -30,7 +31,7 @@
 </p>
 
 <p align="center">
-  Live App: <a href="https://devmeet-egypt.vercel.app"><strong>devmeet-egypt.vercel.app</strong></a> · More: <a href="https://github.com/ahmed-Basal/E-comerce-NodeJs"><strong>E-comerce-NodeJs</strong></a>
+  Live 3D Portfolio: <a href="https://ahmed-basal.github.io"><strong>ahmed-basal.github.io</strong></a> · Live App: <a href="https://devmeet-egypt.vercel.app"><strong>devmeet-egypt.vercel.app</strong></a> · More: <a href="https://github.com/ahmed-Basal/E-comerce-NodeJs"><strong>E-comerce-NodeJs</strong></a>
 </p>
 
 ---
@@ -77,6 +78,7 @@
 ## Contact
 
 <p align="center">
+  <a href="https://ahmed-basal.github.io"><img src="https://img.shields.io/badge/3D_Portfolio-ahmed--basal.github.io-2563eb?style=flat-square&logo=googlechrome&logoColor=ffffff" height="28" alt="Portfolio" /></a>
   <a href="mailto:ahmedbassl913@gmail.com"><img src="https://img.shields.io/badge/Email-ahmedbassl913%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=ffffff" height="28" alt="Email ahmedbassl913@gmail.com" /></a>
   <a href="https://www.linkedin.com/in/ahmed-saad-2234b1408/"><img src="https://img.shields.io/badge/LinkedIn-Ahmed_Saad-0A66C2?style=flat-square&logo=linkedin&logoColor=ffffff" height="28" alt="LinkedIn" /></a>
   <a href="https://wa.me/201016659869"><img src="https://img.shields.io/badge/WhatsApp-%2B20_101_665_9869-059669?style=flat-square&logo=whatsapp&logoColor=ffffff" height="28" alt="WhatsApp" /></a>
