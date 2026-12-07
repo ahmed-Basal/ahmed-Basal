@@ -29,7 +29,6 @@
   <a href="https://github.com/ahmed-Basal/VidePlus"><img src="assets/project-vidpulse.png" alt="VidPulse — Video Streaming & Creator Studio" width="420" /></a>
   <a href="https://github.com/ahmed-Basal/codecollabs"><img src="assets/project-codecollab.png" alt="CodeCollab — Developer Collaboration Workspace" width="420" /></a>
   <a href="https://github.com/ahmed-Basal/ShopVerse"><img src="assets/project-shopverse.png" alt="ShopVerse — Full-Stack E-Commerce & Admin" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/questmind-3d"><img src="assets/project-questmind.png" alt="QuestMind 3D — ADHD Desktop OS" width="420" /></a>
 </p>
 
 <p align="center">

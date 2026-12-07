@@ -8,6 +8,7 @@ const EXCLUDED = new Set([
   'sportz-webscoket-',
   'leavemangemetnSystem',
   'schoolmangement',
+  'questmind-3d',
 ]);
 
 const FALLBACK_DESCRIPTIONS = {
@@ -16,7 +17,6 @@ const FALLBACK_DESCRIPTIONS = {
   VidePlus: 'Video streaming, Creator Studio & SSE platform (.NET 10 VSA, Next.js 15)',
   codecollabs: 'Developer collaboration workspace with VSA & CQRS (.NET 9, PostgreSQL)',
   ShopVerse: 'E-commerce storefront & RBAC admin (Angular 17, Node.js, Prisma)',
-  'questmind-3d': '3D Neo-Brutalist desktop focus & task OS (TypeScript, Electron, SQLite)',
   'E-comerce-NodeJs': 'Full-stack e-commerce (Angular 17, PrimeNG, Node.js, MongoDB)',
 };
 

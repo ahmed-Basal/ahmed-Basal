@@ -29,7 +29,6 @@
   <a href="https://github.com/ahmed-Basal/VidePlus"><img src="assets/project-vidpulse.png" alt="VidPulse — Video Streaming & Creator Studio" width="420" /></a>
   <a href="https://github.com/ahmed-Basal/codecollabs"><img src="assets/project-codecollab.png" alt="CodeCollab — Developer Collaboration Workspace" width="420" /></a>
   <a href="https://github.com/ahmed-Basal/ShopVerse"><img src="assets/project-shopverse.png" alt="ShopVerse — Full-Stack E-Commerce & Admin" width="420" /></a>
-  <a href="https://github.com/ahmed-Basal/questmind-3d"><img src="assets/project-questmind.png" alt="QuestMind 3D — ADHD Desktop OS" width="420" /></a>
 </p>
 
 <p align="center">
@@ -75,10 +74,10 @@
 ### Recently Updated Repositories
 | Repository | Summary | Language | Updated |
 |---|---|---|---|
+| [**CoinChangeGui**](https://github.com/ahmed-Basal/CoinChangeGui) | Software repository | `TypeScript` | 2026-12-06 |
 | [**VidePlus**](https://github.com/ahmed-Basal/VidePlus) | Full-stack video streaming platform built with .NET 10 Vertical S... | `TypeScript` | 2026-12-06 |
 | [**CURATED**](https://github.com/ahmed-Basal/CURATED) | Self-hosted luxury e-commerce storefront & admin platform (.NET 1... | `TypeScript` | 2026-12-06 |
 | [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Open-source meetup, ticketing & community platform for Egypt's de... | `C#` | 2026-12-06 |
-| [**questmind-3d**](https://github.com/ahmed-Basal/questmind-3d) | 3D Neo-Brutalist desktop focus & task management OS (TypeScript, ... | `TypeScript` | 2026-12-04 |
 | [**codecollabs**](https://github.com/ahmed-Basal/codecollabs) | Developer collaboration workspace with Vertical Slice Architectur... | `C#` | 2026-12-01 |
 
 ---
