@@ -9,6 +9,7 @@ const EXCLUDED = new Set([
   'leavemangemetnSystem',
   'schoolmangement',
   'questmind-3d',
+  'ShopVerse',
 ]);
 
 const FALLBACK_DESCRIPTIONS = {
@@ -16,7 +17,6 @@ const FALLBACK_DESCRIPTIONS = {
   'Event-Hub': 'Meetup, ticketing & community platform for Egypt (.NET 11, Next.js 15)',
   VidePlus: 'Video streaming, Creator Studio & SSE platform (.NET 10 VSA, Next.js 15)',
   codecollabs: 'Developer collaboration workspace with VSA & CQRS (.NET 9, PostgreSQL)',
-  ShopVerse: 'E-commerce storefront & RBAC admin (Angular 17, Node.js, Prisma)',
   'E-comerce-NodeJs': 'Full-stack e-commerce (Angular 17, PrimeNG, Node.js, MongoDB)',
 };
 
