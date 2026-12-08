@@ -73,10 +73,10 @@
 ### Recently Updated Repositories
 | Repository | Summary | Language | Updated |
 |---|---|---|---|
+| [**CURATED**](https://github.com/ahmed-Basal/CURATED) | Full-stack luxury e-commerce platform (.NET 10, Next.js 15, React... | `TypeScript` | 2026-12-08 |
+| [**VidePlus**](https://github.com/ahmed-Basal/VidePlus) | Full-stack video streaming platform built with .NET 10 Vertical S... | `TypeScript` | 2026-12-08 |
+| [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Open-source meetup, ticketing & community platform for Egypt's de... | `TypeScript` | 2026-12-08 |
 | [**CoinChangeGui**](https://github.com/ahmed-Basal/CoinChangeGui) | Software repository | `TypeScript` | 2026-12-06 |
-| [**VidePlus**](https://github.com/ahmed-Basal/VidePlus) | Full-stack video streaming platform built with .NET 10 Vertical S... | `TypeScript` | 2026-12-06 |
-| [**CURATED**](https://github.com/ahmed-Basal/CURATED) | Self-hosted luxury e-commerce storefront & admin platform (.NET 1... | `TypeScript` | 2026-12-06 |
-| [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Open-source meetup, ticketing & community platform for Egypt's de... | `C#` | 2026-12-06 |
 | [**codecollabs**](https://github.com/ahmed-Basal/codecollabs) | Developer collaboration workspace with Vertical Slice Architectur... | `C#` | 2026-12-01 |
 
 ---
