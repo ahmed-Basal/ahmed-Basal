@@ -73,11 +73,11 @@
 ### Recently Updated Repositories
 | Repository | Summary | Language | Updated |
 |---|---|---|---|
+| [**VidePlus**](https://github.com/ahmed-Basal/VidePlus) | Full-stack video streaming platform built with .NET 10 Vertical S... | `TypeScript` | 2026-12-15 |
+| [**CURATED**](https://github.com/ahmed-Basal/CURATED) | Full-stack luxury e-commerce platform (.NET 10, Next.js 15, React... | `TypeScript` | 2026-12-15 |
+| [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Open-source meetup, ticketing & community platform for Egypt's de... | `TypeScript` | 2026-12-15 |
 | [**Gatherly**](https://github.com/ahmed-Basal/Gatherly) | Gatherly — Global developer meetup, concurrency-safe ticketing, r... | `TypeScript` | 2026-12-14 |
 | [**VELORA**](https://github.com/ahmed-Basal/VELORA) | VELORA — Luxury fashion e-commerce platform (.NET 11 Vertical Sli... | `C#` | 2026-12-14 |
-| [**CURATED**](https://github.com/ahmed-Basal/CURATED) | Full-stack luxury e-commerce platform (.NET 10, Next.js 15, React... | `TypeScript` | 2026-12-08 |
-| [**VidePlus**](https://github.com/ahmed-Basal/VidePlus) | Full-stack video streaming platform built with .NET 10 Vertical S... | `TypeScript` | 2026-12-08 |
-| [**Event-Hub**](https://github.com/ahmed-Basal/Event-Hub) | Open-source meetup, ticketing & community platform for Egypt's de... | `TypeScript` | 2026-12-08 |
 
 ---
 
