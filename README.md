@@ -73,11 +73,11 @@
 ### Recently Updated Repositories
 | Repository | Summary | Language | Updated |
 |---|---|---|---|
+| [**cicd-notebook**](https://github.com/ahmed-Basal/cicd-notebook) | Software repository | `TypeScript` | 2026-12-22 |
+| [**vodafone-cs-radar**](https://github.com/ahmed-Basal/vodafone-cs-radar) | Software repository | `TypeScript` | 2026-12-22 |
 | [**EventPulse**](https://github.com/ahmed-Basal/EventPulse) | EventPulse — Multi-Tenant Event & Ticketing SaaS (Next.js 15, Nes... | `TypeScript` | 2026-12-17 |
 | [**mercato-platform**](https://github.com/ahmed-Basal/mercato-platform) | Mercato — Multi-Tenant E-Commerce SaaS & B2B Workspaces (Laravel ... | `PHP` | 2026-12-17 |
 | [**msmo**](https://github.com/ahmed-Basal/msmo) | Masmo (مسموع) .NET 11 Modular Monolith Backend | `C#` | 2026-12-16 |
-| [**VidePlus**](https://github.com/ahmed-Basal/VidePlus) | Full-stack video streaming platform built with .NET 10 Vertical S... | `TypeScript` | 2026-12-16 |
-| [**Convene**](https://github.com/ahmed-Basal/Convene) | Convene — Global engineering meetup, concurrency-safe ticketing, ... | `C#` | 2026-12-16 |
 
 ---
 
