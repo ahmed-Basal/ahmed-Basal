@@ -70,15 +70,6 @@
   </picture>
 </p>
 
-### Recently Updated Repositories
-| Repository | Summary | Language | Updated |
-|---|---|---|---|
-| [**aws-notebook**](https://github.com/ahmed-Basal/aws-notebook) | Software repository | `TypeScript` | 2026-12-22 |
-| [**cicd-notebook**](https://github.com/ahmed-Basal/cicd-notebook) | Software repository | `TypeScript` | 2026-12-22 |
-| [**vodafone-cs-radar**](https://github.com/ahmed-Basal/vodafone-cs-radar) | Software repository | `TypeScript` | 2026-12-22 |
-| [**EventPulse**](https://github.com/ahmed-Basal/EventPulse) | EventPulse — Multi-Tenant Event & Ticketing SaaS (Next.js 15, Nes... | `TypeScript` | 2026-12-17 |
-| [**mercato-platform**](https://github.com/ahmed-Basal/mercato-platform) | Mercato — Multi-Tenant E-Commerce SaaS & B2B Workspaces (Laravel ... | `PHP` | 2026-12-17 |
-
 ---
 
 ## Contact

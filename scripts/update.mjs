@@ -12,14 +12,6 @@ const EXCLUDED = new Set([
   'ShopVerse',
 ]);
 
-const FALLBACK_DESCRIPTIONS = {
-  CURATED: 'Luxury e-commerce storefront & admin platform (.NET 10, Next.js 15)',
-  'Event-Hub': 'Meetup, ticketing & community platform for Egypt (.NET 11, Next.js 15)',
-  VidePlus: 'Video streaming, Creator Studio & SSE platform (.NET 10 VSA, Next.js 15)',
-  codecollabs: 'Developer collaboration workspace with VSA & CQRS (.NET 9, PostgreSQL)',
-  'E-comerce-NodeJs': 'Full-stack e-commerce (Angular 17, PrimeNG, Node.js, MongoDB)',
-};
-
 const THEMES = {
   light: {
     bg: '#ffffff',
@@ -179,24 +171,8 @@ async function main() {
     fs.writeFileSync(path.resolve(`assets/langs-${mode}.svg`), buildLangsSvg(topLangs, theme), 'utf8');
   }
 
-  const recentRows = ownRepos.slice(0, 5).map((r) => {
-    const rawDesc = r.description || FALLBACK_DESCRIPTIONS[r.name] || 'Software repository';
-    const trimmed = rawDesc.length > 68 ? `${rawDesc.slice(0, 65)}...` : rawDesc;
-    const desc = trimmed.replace(/\|/g, '\\|');
-    const lang = r.language || '—';
-    const pushed = r.pushed_at ? r.pushed_at.slice(0, 10) : '—';
-    return `| [**${r.name}**](${r.html_url}) | ${desc} | \`${lang}\` | ${pushed} |`;
-  });
-
-  const recentTable = [
-    '| Repository | Summary | Language | Updated |',
-    '|---|---|---|---|',
-    ...recentRows,
-  ].join('\n');
-
   const template = fs.readFileSync(path.resolve('README.template.md'), 'utf8');
-  const output = template.replace('<!--RECENT-->', recentTable);
-  fs.writeFileSync(path.resolve('README.md'), output, 'utf8');
+  fs.writeFileSync(path.resolve('README.md'), template, 'utf8');
   console.log('Updated README.md and light/dark Studio Editorial SVGs');
 }
 

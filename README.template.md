@@ -70,9 +70,6 @@
   </picture>
 </p>
 
-### Recently Updated Repositories
-<!--RECENT-->
-
 ---
 
 ## Contact
